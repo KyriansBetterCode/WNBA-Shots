@@ -6,7 +6,7 @@
 
 ## 1. Where did it come from?
 
-- **Shots:** The 2025 WNBA regular-season shot chart from stats.nba.com, pulled with the `nba_api` Python package. Pulled on: *[your pull date]*. Download it with `shotdata.py`.
+- **Shots:** The 2025 WNBA regular-season shot chart from stats.nba.com, pulled with the `nba_api` Python package. Pulled on: August 31, 2026. Download it with `shotdata.py`.
 - **Player bios:** Height, weight and position from the `nba_api` team roster endpoint (`CommonTeamRoster`, league_id "10", season "2025"), one roster per team. Pulled on October 31, 2026.
 - **The join:** Bios are matched to shots on `player_id`, many shots to one player. The result is `shots_with_bios.csv`.
 - **Rebuild:** Run `shotdata.py` (raw shots), then `freeze_notebook.ipynb` (writes `wnba_clean.csv`), then `buildBiosWithShots.ipynb` (pulls the bios and writes `shots_with_bios.csv`). The raw, clean and joined files stay on my laptop and are gitignored. The repo holds the freeze notebook, the freeze receipt and a 10,000-row sample (`wnba_sample_10k.csv`, seed 651).
